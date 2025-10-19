@@ -13,7 +13,13 @@ public class UserController {
     
     @Autowired
     private UserService userService;
-    
+
+    /**
+     * http://localhost:10000/api/users?page=1&limit=10
+     * @param page
+     * @param limit
+     * @return
+     */
     @GetMapping
     public ResponseResult<Page<User>> getUserList(
             @RequestParam(defaultValue = "1") Integer page,
