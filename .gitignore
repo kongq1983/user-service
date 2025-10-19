@@ -1,0 +1,43 @@
+# IntelliJ IDEA ignore file for user-service project
+
+# Build output directories
+target/
+bin/
+
+# IDE specific files
+.idea/
+*.iws
+*.iml
+*.iprwej/
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# OS generated files
+.DS_Store
+Thumbs.db
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot
+*.jar
+*.war
+*.ear
+!**/src/main/resources/**/*.jar
+
+# Database files
+*.h2.db
+*.mv.db
+*.trace.db
+
+# Test output
+test-output/
+
+# Coverage reports
+coverage/
+jacoco/
